@@ -1,0 +1,36 @@
+{
+  "server": {
+    "ip": "8.138.40.155",
+    "domain": "wppmd.xyz",
+    "ssh_alias": "aliyun-ecs",
+    "ssh_key": "~/.ssh/garytan.pem",
+    "user": "root"
+  },
+  "paths": {
+    "web_root_host": "/opt/1panel/apps/openresty/openresty/root",
+    "web_root_container": "/usr/share/nginx/html",
+    "nginx_conf_dir": "/opt/1panel/www/conf.d",
+    "nginx_conf_file": "/opt/1panel/www/conf.d/static-reports.conf"
+  },
+  "docker": {
+    "openresty_container": "1Panel-openresty-wa9e"
+  },
+  "published": {
+    "fte": {
+      "subdir": "fte",
+      "files": [
+        "fte_superiority_0501_0517_decision_report.html",
+        "fte_superiority_0501_0517_category_summary.html"
+      ],
+      "urls": [
+        "http://wppmd.xyz/fte/fte_superiority_0501_0517_decision_report.html",
+        "http://wppmd.xyz/fte/fte_superiority_0501_0517_category_summary.html"
+      ]
+    },
+    "skills": {
+      "subdir": "skills",
+      "files": ["skill-guide.html"],
+      "urls": ["http://wppmd.xyz/skills/skill-guide.html"]
+    }
+  }
+}
