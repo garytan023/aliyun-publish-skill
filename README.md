@@ -40,10 +40,9 @@ cp -r . ~/.claude/skills/aliyun-publish
 - "deploy this report"
 - "上传网页"
 
-## 已发布页面
+## 已发布页面示例
 
 | 页面 | URL |
 |------|-----|
-| FTE 决策报告 | http://wppmd.xyz/fte/fte_superiority_0501_0517_decision_report.html |
-| FTE 品类汇总 | http://wppmd.xyz/fte/fte_superiority_0501_0517_category_summary.html |
+| 数据报告 | http://wppmd.xyz/fte/report.html |
 | Skill 指南 | http://wppmd.xyz/skills/skill-guide.html |
